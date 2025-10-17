@@ -1,2 +1,0 @@
-# jaam-berapa-sekarang
-web
